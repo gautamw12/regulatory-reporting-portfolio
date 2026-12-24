@@ -1,0 +1,27 @@
+driver_line,component,sort_order,line_name
+H-L1-CASH,HQLA,10,Level 1 - coins and banknotes
+H-L1-CB,HQLA,20,Level 1 - central bank reserves
+H-L1-SEC,HQLA,30,Level 1 - securities
+H-L2A,HQLA,40,Level 2A securities (after 15% haircut)
+H-L2B,HQLA,50,Level 2B securities (after 25% / 50% haircut)
+H-CAP,HQLA,60,Cap adjustment (40% Level 2 / 15% Level 2B)
+H-NON,HQLA,70,Not HQLA (memo)
+O-RET-STABLE,OUTFLOW,110,Retail and small business deposits - stable
+O-RET-LESS,OUTFLOW,120,Retail and small business deposits - less stable
+O-OPER,OUTFLOW,130,Operational deposits
+O-NONOP-NONFIN,OUTFLOW,140,Non-operational deposits - non-financial counterparties
+O-NONOP-FIN,OUTFLOW,150,Non-operational deposits - financial and other legal entities
+O-DEBT,OUTFLOW,160,Unsecured debt issued
+O-SECURED,OUTFLOW,170,Secured wholesale funding
+O-DERIV,OUTFLOW,180,Derivatives and collateral requirements
+O-DEBT-PRODUCTS,OUTFLOW,190,Loss of funding on debt products
+O-FACILITIES,OUTFLOW,200,Committed credit and liquidity facilities
+O-OTHER-CONTRACTUAL,OUTFLOW,210,Other contractual funding obligations
+O-CONTINGENT,OUTFLOW,220,Other contingent funding obligations
+I-SECURED,INFLOW,310,Secured lending (reverse repos and margin loans)
+I-LOANS-RETAIL,INFLOW,320,Loan inflows - retail and small business
+I-LOANS-NONFIN,INFLOW,330,Loan inflows - non-financial wholesale
+I-LOANS-FIN,INFLOW,340,Loan inflows - financial institutions and central banks
+I-SEC-MATURING,INFLOW,350,Maturing securities not in HQLA
+I-OTHER,INFLOW,360,Other cash inflows (derivatives and other contractual)
+I-CAP,INFLOW,370,Inflow cap adjustment (75% of outflows)

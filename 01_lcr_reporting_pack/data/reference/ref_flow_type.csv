@@ -1,0 +1,10 @@
+flow_type,direction,description
+DERIV_NET_OUTFLOW,OUT,Net derivative cash outflows by netting set
+DERIV_COLLATERAL_OUTFLOW,OUT,Additional collateral needs on derivatives (downgrade triggers / valuation changes)
+UNSECURED_DEBT_ISSUED,OUT,Unsecured debt securities issued by the bank
+STRUCTURED_FUNDING_ISSUED,OUT,Covered bonds / ABS / structured funding issued by the bank
+OTHER_CONTRACTUAL_OUTFLOW,OUT,Other contractual cash outflows
+TRADE_FINANCE_CONTINGENT,OUT,Contingent trade finance obligations
+GUARANTEE_NON_TRADE,OUT,Guarantees and letters of credit unrelated to trade finance
+DERIV_NET_INFLOW,IN,Net derivative cash inflows by netting set
+OTHER_CONTRACTUAL_INFLOW,IN,Other contractual cash inflows

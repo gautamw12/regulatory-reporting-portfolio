@@ -1,0 +1,262 @@
+case_id,area,title,check,expected,actual,result
+UAT-H01,HQLA classification,Level 1 assets take no haircut,Coins rule,H110,H110,PASS
+UAT-H01,HQLA classification,Level 1 assets take no haircut,Reserves rule,H120,H120,PASS
+UAT-H01,HQLA classification,Level 1 assets take no haircut,0% RW sovereign rule,H130,H130,PASS
+UAT-H01,HQLA classification,Level 1 assets take no haircut,0% RW MDB rule,H130,H130,PASS
+UAT-H01,HQLA classification,Level 1 assets take no haircut,Level 1 total,200,200,PASS
+UAT-H01,HQLA classification,Level 1 assets take no haircut,HQLA,200,200,PASS
+UAT-H02,HQLA classification,Level 2A assets take a 15% haircut,20% RW sovereign rule,H210,H210,PASS
+UAT-H02,HQLA classification,Level 2A assets take a 15% haircut,20% RW PSE rule,H210,H210,PASS
+UAT-H02,HQLA classification,Level 2A assets take a 15% haircut,AA- corporate rule,H220,H220,PASS
+UAT-H02,HQLA classification,Level 2A assets take a 15% haircut,AA+ covered bond rule,H230,H230,PASS
+UAT-H02,HQLA classification,Level 2A assets take a 15% haircut,Weighted value of one bond,85,85,PASS
+UAT-H02,HQLA classification,Level 2A assets take a 15% haircut,Level 2A total,340,340,PASS
+UAT-H03,HQLA classification,Corporate bond rating boundary between Level 2A and Level 2B,AA- is Level 2A,LEVEL_2A,LEVEL_2A,PASS
+UAT-H03,HQLA classification,Corporate bond rating boundary between Level 2A and Level 2B,AA- weighted,85,85,PASS
+UAT-H03,HQLA classification,Corporate bond rating boundary between Level 2A and Level 2B,A+ is Level 2B,LEVEL_2B,LEVEL_2B,PASS
+UAT-H03,HQLA classification,Corporate bond rating boundary between Level 2A and Level 2B,A+ rule,H320,H320,PASS
+UAT-H03,HQLA classification,Corporate bond rating boundary between Level 2A and Level 2B,A+ weighted,50,50,PASS
+UAT-H04,HQLA classification,Corporate bond rating boundary between Level 2B and not HQLA,BBB- is Level 2B,LEVEL_2B,LEVEL_2B,PASS
+UAT-H04,HQLA classification,Corporate bond rating boundary between Level 2B and not HQLA,BBB- weighted,50,50,PASS
+UAT-H04,HQLA classification,Corporate bond rating boundary between Level 2B and not HQLA,BB+ is not HQLA,NON_HQLA,NON_HQLA,PASS
+UAT-H04,HQLA classification,Corporate bond rating boundary between Level 2B and not HQLA,BB+ rule,H990,H990,PASS
+UAT-H04,HQLA classification,Corporate bond rating boundary between Level 2B and not HQLA,BB+ weighted,0,0,PASS
+UAT-H05,HQLA classification,"Securities issued by financial institutions are excluded, except covered bonds",Bank senior bond rule,H910,H910,PASS
+UAT-H05,HQLA classification,"Securities issued by financial institutions are excluded, except covered bonds",Insurer senior bond rule,H910,H910,PASS
+UAT-H05,HQLA classification,"Securities issued by financial institutions are excluded, except covered bonds",Bank equity rule,H920,H920,PASS
+UAT-H05,HQLA classification,"Securities issued by financial institutions are excluded, except covered bonds",Bank covered bond is Level 2A,LEVEL_2A,LEVEL_2A,PASS
+UAT-H05,HQLA classification,"Securities issued by financial institutions are excluded, except covered bonds",Level 2A total,85,85,PASS
+UAT-H05,HQLA classification,"Securities issued by financial institutions are excluded, except covered bonds",Level 2B total,0,0,PASS
+UAT-H06,HQLA classification,An encumbered Level 1 bond is excluded from the stock,Pledged bond rule,H010,H010,PASS
+UAT-H06,HQLA classification,An encumbered Level 1 bond is excluded from the stock,Exclusion reason,ENCUMBERED,ENCUMBERED,PASS
+UAT-H06,HQLA classification,An encumbered Level 1 bond is excluded from the stock,HQLA,100,100,PASS
+UAT-H07,HQLA classification,An asset outside treasury control is excluded,Rule,H020,H020,PASS
+UAT-H07,HQLA classification,An asset outside treasury control is excluded,HQLA,100,100,PASS
+UAT-H08,HQLA classification,RMBS needs AA or better and takes a 25% haircut,AA RMBS rule,H310,H310,PASS
+UAT-H08,HQLA classification,RMBS needs AA or better and takes a 25% haircut,AA RMBS weighted,75,75,PASS
+UAT-H08,HQLA classification,RMBS needs AA or better and takes a 25% haircut,AA- RMBS is not HQLA,NON_HQLA,NON_HQLA,PASS
+UAT-H09,HQLA classification,Equity must be in a major index,Index equity rule,H330,H330,PASS
+UAT-H09,HQLA classification,Equity must be in a major index,Index equity weighted,50,50,PASS
+UAT-H09,HQLA classification,Equity must be in a major index,Non-index equity is not HQLA,NON_HQLA,NON_HQLA,PASS
+UAT-H10,HQLA classification,Required reserves that cannot be withdrawn are excluded,Required reserves rule,H030,H030,PASS
+UAT-H10,HQLA classification,Required reserves that cannot be withdrawn are excluded,HQLA,70,70,PASS
+UAT-H11,HQLA classification,Missing or unrecognised rating never qualifies,Unrated bond is not HQLA,NON_HQLA,NON_HQLA,PASS
+UAT-H11,HQLA classification,Missing or unrecognised rating never qualifies,Unknown rating is not HQLA,NON_HQLA,NON_HQLA,PASS
+UAT-H11,HQLA classification,Missing or unrecognised rating never qualifies,Control DQ06 flags the unknown rating,FAIL,FAIL,PASS
+UAT-H12,HQLA classification,Sovereign rated BBB with a 50% risk weight is Level 2B,Rule,H340,H340,PASS
+UAT-H12,HQLA classification,Sovereign rated BBB with a 50% risk weight is Level 2B,Weighted,50,50,PASS
+UAT-C01,HQLA caps,No cap binding,Level 2B cap adjustment,0,0,PASS
+UAT-C01,HQLA caps,No cap binding,Level 2 cap adjustment,0,0,PASS
+UAT-C01,HQLA caps,No cap binding,HQLA,144,144,PASS
+UAT-C01,HQLA caps,No cap binding,15% cap flag,N,N,PASS
+UAT-C01,HQLA caps,No cap binding,40% cap flag,N,N,PASS
+UAT-C02,HQLA caps,15% Level 2B cap binding on its own,Level 2B before cap,30,30,PASS
+UAT-C02,HQLA caps,15% Level 2B cap binding on its own,Level 2B cap adjustment,12.353,12.353,PASS
+UAT-C02,HQLA caps,15% Level 2B cap binding on its own,Level 2 cap adjustment,0,0,PASS
+UAT-C02,HQLA caps,15% Level 2B cap binding on its own,HQLA,117.647,117.647,PASS
+UAT-C02,HQLA caps,15% Level 2B cap binding on its own,15% cap flag,Y,Y,PASS
+UAT-C02,HQLA caps,15% Level 2B cap binding on its own,Level 2B share of HQLA after cap (%),15,15,PASS
+UAT-C03,HQLA caps,40% Level 2 cap binding on its own,Level 2B cap adjustment,0,0,PASS
+UAT-C03,HQLA caps,40% Level 2 cap binding on its own,Level 2 cap adjustment,45,45,PASS
+UAT-C03,HQLA caps,40% Level 2 cap binding on its own,HQLA,100,100,PASS
+UAT-C03,HQLA caps,40% Level 2 cap binding on its own,40% cap flag,Y,Y,PASS
+UAT-C03,HQLA caps,40% Level 2 cap binding on its own,Level 2 share of HQLA after cap (%),40,40,PASS
+UAT-C04,HQLA caps,Both caps binding at once,Level 2B cap adjustment,15,15,PASS
+UAT-C04,HQLA caps,Both caps binding at once,Level 2 cap adjustment,60,60,PASS
+UAT-C04,HQLA caps,Both caps binding at once,HQLA,100,100,PASS
+UAT-C04,HQLA caps,Both caps binding at once,15% cap flag,Y,Y,PASS
+UAT-C04,HQLA caps,Both caps binding at once,40% cap flag,Y,Y,PASS
+UAT-C05,HQLA caps,No Level 1 assets: Level 2 cannot count at all,Level 2B cap adjustment,30,30,PASS
+UAT-C05,HQLA caps,No Level 1 assets: Level 2 cannot count at all,Level 2 cap adjustment,85,85,PASS
+UAT-C05,HQLA caps,No Level 1 assets: Level 2 cannot count at all,HQLA,0,0,PASS
+UAT-C05,HQLA caps,No Level 1 assets: Level 2 cannot count at all,LCR (%),0,0,PASS
+UAT-C05,HQLA caps,No Level 1 assets: Level 2 cannot count at all,Breach flag,Y,Y,PASS
+UAT-C06,HQLA caps,Level 2B exactly at the 15% limit: cap not binding,Level 2B cap adjustment,0,0,PASS
+UAT-C06,HQLA caps,Level 2B exactly at the 15% limit: cap not binding,HQLA,100,100,PASS
+UAT-C06,HQLA caps,Level 2B exactly at the 15% limit: cap not binding,15% cap flag,N,N,PASS
+UAT-C07,HQLA caps,"Cap percentages are parameters, not code",Level 2B cap adjustment,20,20,PASS
+UAT-C07,HQLA caps,"Cap percentages are parameters, not code",HQLA,100,100,PASS
+UAT-O01,Outflows - retail,Stable versus less stable retail deposits,Insured + transactional,O101,O101,PASS
+UAT-O01,Outflows - retail,Stable versus less stable retail deposits,Insured + relationship,O101,O101,PASS
+UAT-O01,Outflows - retail,Stable versus less stable retail deposits,Insured only,O102,O102,PASS
+UAT-O01,Outflows - retail,Stable versus less stable retail deposits,Uninsured transactional,O102,O102,PASS
+UAT-O01,Outflows - retail,Stable versus less stable retail deposits,Stable weighted,50,50,PASS
+UAT-O01,Outflows - retail,Stable versus less stable retail deposits,Less stable weighted,100,100,PASS
+UAT-O01,Outflows - retail,Stable versus less stable retail deposits,Total outflows,300,300,PASS
+UAT-O02,Outflows - retail,Retail term deposit at the 30-day boundary,Day 30 is inside,O102,O102,PASS
+UAT-O02,Outflows - retail,Retail term deposit at the 30-day boundary,Day 31 is outside,O100,O100,PASS
+UAT-O02,Outflows - retail,Retail term deposit at the 30-day boundary,Day 31 weighted,0,0,PASS
+UAT-O02,Outflows - retail,Retail term deposit at the 30-day boundary,Day 31 not in unweighted,N,N,PASS
+UAT-O02,Outflows - retail,Retail term deposit at the 30-day boundary,Day 31 with early withdrawal is inside,O102,O102,PASS
+UAT-O02,Outflows - retail,Retail term deposit at the 30-day boundary,Total outflows,200,200,PASS
+UAT-O03,Outflows - retail,Small business deposits follow the retail treatment,Stable,O111,O111,PASS
+UAT-O03,Outflows - retail,Small business deposits follow the retail treatment,Less stable,O112,O112,PASS
+UAT-O03,Outflows - retail,Small business deposits follow the retail treatment,Term beyond 30 days,O110,O110,PASS
+UAT-O03,Outflows - retail,Small business deposits follow the retail treatment,Total outflows,150,150,PASS
+UAT-O04,Outflows - wholesale,Operational and non-operational deposits of non-financial counterparties,Operational 25%,250,250,PASS
+UAT-O04,Outflows - wholesale,Operational and non-operational deposits of non-financial counterparties,Operational insured 5%,50,50,PASS
+UAT-O04,Outflows - wholesale,Operational and non-operational deposits of non-financial counterparties,Non-operational 40%,400,400,PASS
+UAT-O04,Outflows - wholesale,Operational and non-operational deposits of non-financial counterparties,Non-operational insured 20%,200,200,PASS
+UAT-O04,Outflows - wholesale,Operational and non-operational deposits of non-financial counterparties,Sovereign 40%,400,400,PASS
+UAT-O04,Outflows - wholesale,Operational and non-operational deposits of non-financial counterparties,Central bank 40%,400,400,PASS
+UAT-O04,Outflows - wholesale,Operational and non-operational deposits of non-financial counterparties,Rule for insured non-operational,O131,O131,PASS
+UAT-O04,Outflows - wholesale,Operational and non-operational deposits of non-financial counterparties,Total outflows,"1,700","1,700",PASS
+UAT-O05,Outflows - wholesale,Deposits from financial institutions and other legal entities,Bank demand 100%,"1,000","1,000",PASS
+UAT-O05,Outflows - wholesale,Deposits from financial institutions and other legal entities,Insurer term day 45 excluded,O120,O120,PASS
+UAT-O05,Outflows - wholesale,Deposits from financial institutions and other legal entities,Insurer term day 30 at 100%,"1,000","1,000",PASS
+UAT-O05,Outflows - wholesale,Deposits from financial institutions and other legal entities,Bank operational 25%,250,250,PASS
+UAT-O05,Outflows - wholesale,Deposits from financial institutions and other legal entities,Other legal entity 100%,"1,000","1,000",PASS
+UAT-O05,Outflows - wholesale,Deposits from financial institutions and other legal entities,Total outflows,"3,250","3,250",PASS
+UAT-O06,Outflows - facilities,Drawdown rates on undrawn committed facilities,Retail 5%,5,5,PASS
+UAT-O06,Outflows - facilities,Drawdown rates on undrawn committed facilities,Small business 5%,5,5,PASS
+UAT-O06,Outflows - facilities,Drawdown rates on undrawn committed facilities,Corporate credit 10% of undrawn 100,10,10,PASS
+UAT-O06,Outflows - facilities,Drawdown rates on undrawn committed facilities,Corporate liquidity 30%,30,30,PASS
+UAT-O06,Outflows - facilities,Drawdown rates on undrawn committed facilities,Bank 40%,40,40,PASS
+UAT-O06,Outflows - facilities,Drawdown rates on undrawn committed facilities,Other financial credit 40%,40,40,PASS
+UAT-O06,Outflows - facilities,Drawdown rates on undrawn committed facilities,Other financial liquidity 100%,100,100,PASS
+UAT-O06,Outflows - facilities,Drawdown rates on undrawn committed facilities,Other legal entity 100%,100,100,PASS
+UAT-O06,Outflows - facilities,Drawdown rates on undrawn committed facilities,Uncommitted goes to contingent row 15,15,15,PASS
+UAT-O06,Outflows - facilities,Drawdown rates on undrawn committed facilities,Uncommitted 2%,2,2,PASS
+UAT-O06,Outflows - facilities,Drawdown rates on undrawn committed facilities,Total outflows,332,332,PASS
+UAT-O07,Outflows - secured,Repo run-off by collateral and counterparty,Level 1 collateral 0%,0,0,PASS
+UAT-O07,Outflows - secured,Repo run-off by collateral and counterparty,Level 2A 15%,15,15,PASS
+UAT-O07,Outflows - secured,Repo run-off by collateral and counterparty,Level 2B RMBS 25%,25,25,PASS
+UAT-O07,Outflows - secured,Repo run-off by collateral and counterparty,Other Level 2B 50%,50,50,PASS
+UAT-O07,Outflows - secured,Repo run-off by collateral and counterparty,Non-HQLA with a bank 100%,100,100,PASS
+UAT-O07,Outflows - secured,Repo run-off by collateral and counterparty,Non-HQLA with the central bank 0%,0,0,PASS
+UAT-O07,Outflows - secured,Repo run-off by collateral and counterparty,Non-HQLA with a domestic PSE 25%,25,25,PASS
+UAT-O07,Outflows - secured,Repo run-off by collateral and counterparty,Maturing day 31 excluded,O200,O200,PASS
+UAT-O07,Outflows - secured,Repo run-off by collateral and counterparty,Total outflows,215,215,PASS
+UAT-O08,Outflows - other,"Derivatives, own debt, contractual and contingent items",Derivative outflow row 11,11,11,PASS
+UAT-O08,Outflows - other,"Derivatives, own debt, contractual and contingent items",Debt maturing day 10 at 100%,100,100,PASS
+UAT-O08,Outflows - other,"Derivatives, own debt, contractual and contingent items",Debt row 8,8,8,PASS
+UAT-O08,Outflows - other,"Derivatives, own debt, contractual and contingent items",Debt maturing day 40 excluded,O400,O400,PASS
+UAT-O08,Outflows - other,"Derivatives, own debt, contractual and contingent items",Covered bond row 12,12,12,PASS
+UAT-O08,Outflows - other,"Derivatives, own debt, contractual and contingent items",Trade finance 5%,5,5,PASS
+UAT-O08,Outflows - other,"Derivatives, own debt, contractual and contingent items",Guarantee 10%,10,10,PASS
+UAT-O08,Outflows - other,"Derivatives, own debt, contractual and contingent items",Total outflows,515,515,PASS
+UAT-O09,Outflows - retail,An operational flag on a retail deposit is ignored,Treated as less stable retail,O102,O102,PASS
+UAT-O09,Outflows - retail,An operational flag on a retail deposit is ignored,Weighted,100,100,PASS
+UAT-I01,Inflows,Loan inflows by counterparty,Retail instalment 50%,5,5,PASS
+UAT-I01,Inflows,Loan inflows by counterparty,Corporate maturity 50%,100,100,PASS
+UAT-I01,Inflows,Loan inflows by counterparty,Interbank maturity 100%,300,300,PASS
+UAT-I01,Inflows,Loan inflows by counterparty,Nothing due within 30 days,I202,I202,PASS
+UAT-I01,Inflows,Loan inflows by counterparty,Total inflows,405,405,PASS
+UAT-I01,Inflows,Loan inflows by counterparty,LIQ1 row 18 unweighted,510,510,PASS
+UAT-I02,Inflows,"Non-performing, revolving and operational balances",Non-performing rule,I200,I200,PASS
+UAT-I02,Inflows,"Non-performing, revolving and operational balances",Non-performing weighted,0,0,PASS
+UAT-I02,Inflows,"Non-performing, revolving and operational balances",Non-performing not in unweighted,N,N,PASS
+UAT-I02,Inflows,"Non-performing, revolving and operational balances",Card minimum payment 50%,15,15,PASS
+UAT-I02,Inflows,"Non-performing, revolving and operational balances",Operational nostro rule,I201,I201,PASS
+UAT-I02,Inflows,"Non-performing, revolving and operational balances",Total inflows,15,15,PASS
+UAT-I03,Inflows,Reverse repo and margin loan inflows by collateral,Level 1 0%,0,0,PASS
+UAT-I03,Inflows,Reverse repo and margin loan inflows by collateral,Level 2A 15%,15,15,PASS
+UAT-I03,Inflows,Reverse repo and margin loan inflows by collateral,RMBS 25%,25,25,PASS
+UAT-I03,Inflows,Reverse repo and margin loan inflows by collateral,Other Level 2B 50%,50,50,PASS
+UAT-I03,Inflows,Reverse repo and margin loan inflows by collateral,Margin loan 50%,50,50,PASS
+UAT-I03,Inflows,Reverse repo and margin loan inflows by collateral,Other collateral 100%,100,100,PASS
+UAT-I03,Inflows,Reverse repo and margin loan inflows by collateral,Day 31 excluded,I100,I100,PASS
+UAT-I03,Inflows,Reverse repo and margin loan inflows by collateral,Total inflows,240,240,PASS
+UAT-I04,Inflows,A maturing security is an inflow only if it is not in the HQLA stock,Non-HQLA bond maturing day 15,100,100,PASS
+UAT-I04,Inflows,A maturing security is an inflow only if it is not in the HQLA stock,Level 1 bond creates no inflow row,0,0,PASS
+UAT-I04,Inflows,A maturing security is an inflow only if it is not in the HQLA stock,Level 1 bond stays in HQLA,100,100,PASS
+UAT-I04,Inflows,A maturing security is an inflow only if it is not in the HQLA stock,Encumbered bond: no inflow,I300,I300,PASS
+UAT-I04,Inflows,A maturing security is an inflow only if it is not in the HQLA stock,Non-HQLA bond maturing day 45 excluded,I301,I301,PASS
+UAT-I04,Inflows,A maturing security is an inflow only if it is not in the HQLA stock,Total inflows,100,100,PASS
+UAT-I05,Inflow cap,Inflow cap binding,Total inflows,90,90,PASS
+UAT-I05,Inflow cap,Inflow cap binding,Capped inflows,75,75,PASS
+UAT-I05,Inflow cap,Inflow cap binding,Net outflows,25,25,PASS
+UAT-I05,Inflow cap,Inflow cap binding,Inflow cap flag,Y,Y,PASS
+UAT-I05,Inflow cap,Inflow cap binding,LCR (%),200,200,PASS
+UAT-I05,Inflow cap,Inflow cap binding,LIQ1 row 20 shows uncapped inflows,90,90,PASS
+UAT-I05,Inflow cap,Inflow cap binding,LIQ1 row 22 shows capped net outflows,25,25,PASS
+UAT-I06,Inflow cap,Inflows exactly at 75% of outflows: cap not binding,Capped inflows,75,75,PASS
+UAT-I06,Inflow cap,Inflows exactly at 75% of outflows: cap not binding,Net outflows,25,25,PASS
+UAT-I06,Inflow cap,Inflows exactly at 75% of outflows: cap not binding,Inflow cap flag,N,N,PASS
+UAT-I07,Inflow cap,Inflows just below the cap,Net outflows,26,26,PASS
+UAT-I07,Inflow cap,Inflows just below the cap,Inflow cap flag,N,N,PASS
+UAT-I07,Inflow cap,Inflows just below the cap,LCR (%),192.308,192.308,PASS
+UAT-R01,Ratio,End-to-end hand calculation on a mini bank,Level 1,500,500,PASS
+UAT-R01,Ratio,End-to-end hand calculation on a mini bank,Level 2A,85,85,PASS
+UAT-R01,Ratio,End-to-end hand calculation on a mini bank,Level 2B,30,30,PASS
+UAT-R01,Ratio,End-to-end hand calculation on a mini bank,HQLA,615,615,PASS
+UAT-R01,Ratio,End-to-end hand calculation on a mini bank,Total outflows,500,500,PASS
+UAT-R01,Ratio,End-to-end hand calculation on a mini bank,Total inflows,120,120,PASS
+UAT-R01,Ratio,End-to-end hand calculation on a mini bank,Net outflows,380,380,PASS
+UAT-R01,Ratio,End-to-end hand calculation on a mini bank,LCR (%),161.842,161.842,PASS
+UAT-R01,Ratio,End-to-end hand calculation on a mini bank,Surplus,235,235,PASS
+UAT-R02,Ratio,No outflows: ratio is not computed and nothing fails,HQLA,100,100,PASS
+UAT-R02,Ratio,No outflows: ratio is not computed and nothing fails,Net outflows,0,0,PASS
+UAT-R02,Ratio,No outflows: ratio is not computed and nothing fails,LCR is NULL,NULL,NULL,PASS
+UAT-R02,Ratio,No outflows: ratio is not computed and nothing fails,Breach flag,N,N,PASS
+UAT-R03,Ratio,Ratio below 100% raises the regulatory alert,LCR (%),90,90,PASS
+UAT-R03,Ratio,Ratio below 100% raises the regulatory alert,Breach flag,Y,Y,PASS
+UAT-R03,Ratio,Ratio below 100% raises the regulatory alert,Control RG01,ALERT,ALERT,PASS
+UAT-R03,Ratio,Ratio below 100% raises the regulatory alert,Control RG02 (internal trigger 110%),ALERT,ALERT,PASS
+UAT-L01,LIQ1 template,Template rows for the mini bank,Row 1 weighted (before caps),615,615,PASS
+UAT-L01,LIQ1 template,Template rows for the mini bank,Row 2 unweighted,"2,500","2,500",PASS
+UAT-L01,LIQ1 template,Template rows for the mini bank,Row 2 weighted,150,150,PASS
+UAT-L01,LIQ1 template,Template rows for the mini bank,Row 3 unweighted,"2,000","2,000",PASS
+UAT-L01,LIQ1 template,Template rows for the mini bank,Row 4 weighted,50,50,PASS
+UAT-L01,LIQ1 template,Template rows for the mini bank,Row 5 unweighted,780,780,PASS
+UAT-L01,LIQ1 template,Template rows for the mini bank,Row 5 weighted,300,300,PASS
+UAT-L01,LIQ1 template,Template rows for the mini bank,Row 6 weighted,100,100,PASS
+UAT-L01,LIQ1 template,Template rows for the mini bank,Row 7 weighted,200,200,PASS
+UAT-L01,LIQ1 template,Template rows for the mini bank,Row 13 unweighted,500,500,PASS
+UAT-L01,LIQ1 template,Template rows for the mini bank,Row 13 weighted,50,50,PASS
+UAT-L01,LIQ1 template,Template rows for the mini bank,Row 16 weighted,500,500,PASS
+UAT-L01,LIQ1 template,Template rows for the mini bank,Row 18 unweighted,170,170,PASS
+UAT-L01,LIQ1 template,Template rows for the mini bank,Row 20 weighted,120,120,PASS
+UAT-L01,LIQ1 template,Template rows for the mini bank,Row 21,615,615,PASS
+UAT-L01,LIQ1 template,Template rows for the mini bank,Row 22,380,380,PASS
+UAT-L01,LIQ1 template,Template rows for the mini bank,Row 23,161.842,161.842,PASS
+UAT-L02,LIQ1 template,"Row 23 is the average of the daily ratios, not row 21 divided by row 22",Day 1 LCR,200,200,PASS
+UAT-L02,LIQ1 template,"Row 23 is the average of the daily ratios, not row 21 divided by row 22",Day 2 LCR,50,50,PASS
+UAT-L02,LIQ1 template,"Row 23 is the average of the daily ratios, not row 21 divided by row 22",Row 21 average,100,100,PASS
+UAT-L02,LIQ1 template,"Row 23 is the average of the daily ratios, not row 21 divided by row 22",Row 22 average,125,125,PASS
+UAT-L02,LIQ1 template,"Row 23 is the average of the daily ratios, not row 21 divided by row 22",Row 23 average of ratios,125,125,PASS
+UAT-L02,LIQ1 template,"Row 23 is the average of the daily ratios, not row 21 divided by row 22",Observations,2,2,PASS
+UAT-M01,Movement explainer,Attribution is exact: numerator and denominator effects,LCR change (pp),-50,-50,PASS
+UAT-M01,Movement explainer,Attribution is exact: numerator and denominator effects,Numerator effect (pp),-20,-20,PASS
+UAT-M01,Movement explainer,Attribution is exact: numerator and denominator effects,Denominator effect (pp),-30,-30,PASS
+UAT-M01,Movement explainer,Attribution is exact: numerator and denominator effects,Reserves line impact,-20,-20,PASS
+UAT-M01,Movement explainer,Attribution is exact: numerator and denominator effects,Financial deposits line impact,-30,-30,PASS
+UAT-M01,Movement explainer,Attribution is exact: numerator and denominator effects,Sum of all line impacts,-50,-50,PASS
+UAT-M01,Movement explainer,Attribution is exact: numerator and denominator effects,Control CA03,PASS,PASS,PASS
+UAT-M02,Movement explainer,A term deposit crossing into the 30-day window is named as the driver,Day 1 LCR,300,300,PASS
+UAT-M02,Movement explainer,A term deposit crossing into the 30-day window is named as the driver,Day 2 LCR,150,150,PASS
+UAT-M02,Movement explainer,A term deposit crossing into the 30-day window is named as the driver,Top position,INSURER-TERM,INSURER-TERM,PASS
+UAT-M02,Movement explainer,A term deposit crossing into the 30-day window is named as the driver,Reason,ENTERED_30D_WINDOW,ENTERED_30D_WINDOW,PASS
+UAT-M02,Movement explainer,A term deposit crossing into the 30-day window is named as the driver,Rule before,O120,O120,PASS
+UAT-M02,Movement explainer,A term deposit crossing into the 30-day window is named as the driver,Rule after,O141,O141,PASS
+UAT-M02,Movement explainer,A term deposit crossing into the 30-day window is named as the driver,Position impact (pp),-150,-150,PASS
+UAT-M03,Movement explainer,A cap that starts to bind appears as its own driver,Level 2B line change,15,15,PASS
+UAT-M03,Movement explainer,A cap that starts to bind appears as its own driver,Cap line change,-12.353,-12.353,PASS
+UAT-M03,Movement explainer,A cap that starts to bind appears as its own driver,HQLA change,2.647,2.647,PASS
+UAT-M03,Movement explainer,A cap that starts to bind appears as its own driver,Commentary mentions the cap,1,1,PASS
+UAT-M04,Movement explainer,Matured and new positions are labelled,Old placement reason,MATURED_OR_CLOSED,MATURED_OR_CLOSED,PASS
+UAT-M04,Movement explainer,Matured and new positions are labelled,New placement reason,NEW,NEW,PASS
+UAT-M04,Movement explainer,Matured and new positions are labelled,Net inflow line change,10,10,PASS
+UAT-M05,Movement explainer,"A roll-over is shown once, at its net effect",Rows for this counterparty,1,1,PASS
+UAT-M05,Movement explainer,"A roll-over is shown once, at its net effect",Reason,ROLLED_OVER,ROLLED_OVER,PASS
+UAT-M05,Movement explainer,"A roll-over is shown once, at its net effect",New trade id is reported,PLACEMENT-2,PLACEMENT-2,PASS
+UAT-M05,Movement explainer,"A roll-over is shown once, at its net effect",Net weighted change,6,6,PASS
+UAT-M05,Movement explainer,"A roll-over is shown once, at its net effect",Line change agrees,6,6,PASS
+UAT-D01,Controls,Unrecognised customer type gets the conservative treatment and is reported,Rule,O190,O190,PASS
+UAT-D01,Controls,Unrecognised customer type gets the conservative treatment and is reported,Weighted at 100%,100,100,PASS
+UAT-D01,Controls,Unrecognised customer type gets the conservative treatment and is reported,Control DQ05 (unknown code),FAIL,FAIL,PASS
+UAT-D01,Controls,Unrecognised customer type gets the conservative treatment and is reported,Control DQ07 (default rule used),FAIL,FAIL,PASS
+UAT-D02,Controls,Drawn amount above the limit,Undrawn floored at zero,0,0,PASS
+UAT-D02,Controls,Drawn amount above the limit,Control DQ03,FAIL,FAIL,PASS
+UAT-D03,Controls,Duplicate position,Control DQ01,FAIL,FAIL,PASS
+UAT-D04,Controls,Contractual date already passed,Kept inside the horizon,O141,O141,PASS
+UAT-D04,Controls,Contractual date already passed,Weighted,100,100,PASS
+UAT-D04,Controls,Contractual date already passed,Control DQ04,FAIL,FAIL,PASS
+UAT-D05,Controls,Clean data passes every data-quality and reconciliation control,Controls not passed,0,0,PASS
+UAT-D05,Controls,Clean data passes every data-quality and reconciliation control,Every position has a rule,0,0,PASS
+UAT-D05,Controls,Clean data passes every data-quality and reconciliation control,Positions in audit trail,16,16,PASS
+UAT-D05,Controls,Clean data passes every data-quality and reconciliation control,Control RC01 (row counts),PASS,PASS,PASS
+UAT-D05,Controls,Clean data passes every data-quality and reconciliation control,Control RC02 (amounts),PASS,PASS,PASS
+UAT-D05,Controls,Clean data passes every data-quality and reconciliation control,Control RC03 (all seven sources present),PASS,PASS,PASS
+UAT-D06,Controls,A missing source snapshot is reported,Control RC03,FAIL,FAIL,PASS
+UAT-D06,Controls,A missing source snapshot is reported,Ratio is still produced for review,161.842,161.842,PASS

@@ -1,0 +1,14 @@
+rule_id,rule_name,rule_type,severity,tolerance,valid_from,valid_to,source
+V-AST-01,Total assets equal total liabilities and equity,INTRA_REPORT,ERROR,0.5,2026-01-01,,Form AS-B1 completion note 4
+V-AST-02,Total assets: residents plus non-residents equal total,INTRA_REPORT,ERROR,0.5,2026-01-01,,Form AS-B1 completion note 5
+V-AST-03,Total liabilities and equity: residents plus non-residents equal total,INTRA_REPORT,ERROR,0.5,2026-01-01,,Form AS-B1 completion note 5
+V-AST-04,Current year profit in the balance sheet equals profit after tax in the P&L,CROSS_REPORT,ERROR,0.5,2026-01-01,,Cross-form check AS-B1 / AS-P1
+V-AST-05,Movement in total equity equals profit for the period,CROSS_PERIOD,WARNING,0.5,2026-01-01,,Internal analytical check
+V-BOR-01,Total liabilities equal total assets,INTRA_REPORT,ERROR,0.5,2026-01-01,,Return BO-AL1 instruction A.3
+V-BOR-02,Total assets: local plus foreign currency equal total,INTRA_REPORT,ERROR,0.5,2026-01-01,,Return BO-AL1 instruction A.4
+V-BOR-03,Current profit in the balance sheet equals profit after tax in the P&L return,CROSS_REPORT,ERROR,0.5,2026-01-01,,Cross-return check BO-AL1 / BO-PL1
+V-BOR-04,Movement in capital and reserves equals profit for the period,CROSS_PERIOD,WARNING,0.5,2026-01-01,,Internal analytical check
+V-CAS-01,Total assets equal total equity and total liabilities,INTRA_REPORT,ERROR,0.5,2026-01-01,,CA-F01 validation v0101
+V-CAS-02,Profit for the year in the balance sheet equals the P&L statement,CROSS_REPORT,ERROR,0.5,2026-01-01,,Cross-template validation v0207
+V-CAS-03,Movement in total equity equals profit for the period,CROSS_PERIOD,WARNING,0.5,2026-01-01,,Internal analytical check
+V-BOR-05,Loans and advances: items A.6.1 to A.6.4 add up to item A.6,INTRA_REPORT,ERROR,0.5,2026-12-31,,"Circular BBC/2026/07 annex, check 6a"

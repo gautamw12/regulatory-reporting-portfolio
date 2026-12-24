@@ -1,0 +1,18 @@
+credit_rating,rating_rank,rating_band
+AAA,1,AAA to AA-
+AA+,2,AAA to AA-
+AA,3,AAA to AA-
+AA-,4,AAA to AA-
+A+,5,A+ to A-
+A,6,A+ to A-
+A-,7,A+ to A-
+BBB+,8,BBB+ to BBB-
+BBB,9,BBB+ to BBB-
+BBB-,10,BBB+ to BBB-
+BB+,11,Below BBB-
+BB,12,Below BBB-
+BB-,13,Below BBB-
+B+,14,Below BBB-
+B,15,Below BBB-
+B-,16,Below BBB-
+CCC,17,Below BBB-

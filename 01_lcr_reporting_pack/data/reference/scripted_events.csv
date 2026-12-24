@@ -1,0 +1,13 @@
+event_date,event_code,description,expected_explainer_signal
+2026-07-15,E1,Hawksworth Energy withdraws USD 600m of non-operational deposits to fund an acquisition.,HQLA down (central bank reserves); non-operational non-financial outflows down; LCR falls.
+2026-07-21,E8,A USD 150m non-HQLA bank bond held as an investment enters the 30-day window (matures 20 Aug).,Inflows up (maturing securities not in HQLA).
+2026-07-28,E2,Demo Bank issues a USD 500m three-year senior note; proceeds held at the central bank.,HQLA up (central bank reserves); no outflow change (maturity beyond 30 days); LCR rises.
+2026-08-03,E7,USD 250m senior note maturing 1 Sep enters the 30-day window.,Unsecured debt outflows up by 250m; LCR falls.
+2026-08-11,E3,USD 800m term deposit from Glenmore Life Assurance (matures 10 Sep) enters the 30-day window.,Non-operational financial outflows up by 800m at 100%; LCR falls sharply.
+2026-08-14,E9,Interim dividend of USD 200m paid.,HQLA down (reserves) and other contractual outflows down by the same amount; small LCR fall.
+2026-08-24,E4,"Treasury switches USD 1,000m of government bonds into corporate bonds (800m) and index equities (200m).","Level 1 down, Level 2B up; 15% Level 2B cap becomes binding; cap adjustment line turns negative."
+2026-09-01,E7b,USD 250m senior note repaid at maturity.,Reserves down 250m; unsecured debt outflows down 250m.
+2026-09-08,E5,Treasury sells the USD 800m of corporate bonds bought on 24 Aug; proceeds held at the central bank.,"Level 2B down, Level 1 up; Level 2B cap no longer binding."
+2026-09-10,E3b,Glenmore Life Assurance term deposit rolled for six months at maturity.,Non-operational financial outflows down by about 800m; LCR recovers.
+2026-09-15,E10,Quarterly corporate tax date: USD 350m leaves corporate operating accounts.,Reserves down; operational deposit outflows down (25%).
+2026-09-28,E6,Quarter-end: corporates draw USD 400m on committed credit facilities over two days; USD 300m of short-term bank deposits placed with Demo Bank.,Reserves net -100m; facility outflows down (10% of 400m); financial deposits up 300m at 100%; LCR falls.

@@ -1,0 +1,62 @@
+rule_id,direction,source,priority,rule_name,cpty_group,product_class,stable_flag,operational_flag,insured_flag,horizon_flag,performing_flag,rate_pct,in_unweighted_flag,liq1_row,driver_line,rate_basis,basel_ref
+O190,OUT,DEPOSIT,5,Deposit with unrecognised counterparty type - conservative 100%,UNKNOWN,,,,,,,100,Y,7,O-NONOP-FIN,CONSERVATIVE_DEFAULT,Internal control
+O100,OUT,DEPOSIT,10,Retail term deposit with residual maturity over 30 days and no early withdrawal right,RETAIL,,,,,OUT,,0,N,3,O-RET-STABLE,BASEL,LCR40.16
+O101,OUT,DEPOSIT,20,Retail deposit - stable (insured and transactional or established relationship),RETAIL,,Y,,,IN,,5,Y,3,O-RET-STABLE,BASEL,LCR40.7
+O102,OUT,DEPOSIT,30,Retail deposit - less stable,RETAIL,,N,,,IN,,10,Y,4,O-RET-LESS,BASEL,LCR40.13
+O110,OUT,DEPOSIT,40,Small business term deposit with residual maturity over 30 days,SME,,,,,OUT,,0,N,3,O-RET-STABLE,BASEL,LCR40.16 and LCR40.22 to LCR40.25
+O111,OUT,DEPOSIT,50,Small business deposit - stable,SME,,Y,,,IN,,5,Y,3,O-RET-STABLE,BASEL,LCR40.22 to LCR40.25
+O112,OUT,DEPOSIT,60,Small business deposit - less stable,SME,,N,,,IN,,10,Y,4,O-RET-LESS,BASEL,LCR40.22 to LCR40.25
+O120,OUT,DEPOSIT,70,Wholesale term deposit not callable within 30 days - outside the horizon,,,,,,OUT,,0,N,7,O-NONOP-FIN,BASEL,LCR40.19 to LCR40.21
+O121,OUT,DEPOSIT,80,Operational deposit fully covered by deposit insurance,,,,Y,Y,IN,,5,Y,6,O-OPER,BASEL,LCR40.26 to LCR40.36
+O122,OUT,DEPOSIT,90,"Operational deposit (clearing, custody, cash management)",,,,Y,,IN,,25,Y,6,O-OPER,BASEL,LCR40.26 to LCR40.36
+O131,OUT,DEPOSIT,100,"Non-operational deposit from non-financial corporate, sovereign, central bank, MDB or PSE - fully insured",NON_FIN_WHOLESALE,,,N,Y,IN,,20,Y,7,O-NONOP-NONFIN,BASEL,LCR40.41
+O132,OUT,DEPOSIT,110,"Non-operational deposit from non-financial corporate, sovereign, central bank, MDB or PSE",NON_FIN_WHOLESALE,,,N,,IN,,40,Y,7,O-NONOP-NONFIN,BASEL,LCR40.40
+O141,OUT,DEPOSIT,120,Non-operational deposit from financial institution or other legal entity,FIN_AND_OTHER,,,N,,IN,,100,Y,7,O-NONOP-FIN,BASEL,LCR40.42
+O199,OUT,DEPOSIT,999,Default - deposit matched no rule,,,,,,,,100,Y,7,O-NONOP-FIN,CONSERVATIVE_DEFAULT,Internal control
+O200,OUT,SFT,10,Secured funding maturing beyond 30 days - outside the horizon,,,,,,OUT,,0,N,9,O-SECURED,BASEL,LCR40.45
+O201,OUT,SFT,20,Secured funding backed by Level 1 assets,,LEVEL_1,,,,IN,,0,Y,9,O-SECURED,BASEL,LCR40.48
+O202,OUT,SFT,30,Secured funding with a central bank,CENTRAL_BANK,,,,,IN,,0,Y,9,O-SECURED,BASEL,LCR40.48
+O203,OUT,SFT,40,Secured funding backed by Level 2A assets,,LEVEL_2A,,,,IN,,15,Y,9,O-SECURED,BASEL,LCR40.48
+O204,OUT,SFT,50,"Secured funding with domestic sovereign, PSE or MDB not backed by Level 1 or 2A assets",DOM_PUBLIC,,,,,IN,,25,Y,9,O-SECURED,BASEL,LCR40.47 and LCR40.48
+O205,OUT,SFT,60,Secured funding backed by Level 2B RMBS,,LEVEL_2B_RMBS,,,,IN,,25,Y,9,O-SECURED,BASEL,LCR40.48
+O206,OUT,SFT,70,Secured funding backed by other Level 2B assets,,LEVEL_2B_OTHER,,,,IN,,50,Y,9,O-SECURED,BASEL,LCR40.48
+O207,OUT,SFT,80,All other secured funding,,,,,,IN,,100,Y,9,O-SECURED,BASEL,LCR40.48
+O300,OUT,FACILITY,10,Uncommitted / unconditionally revocable facility,,UNCOMMITTED,,,,,,2,Y,15,O-CONTINGENT,NATIONAL_DISCRETION_ASSUMED,LCR40.67 to LCR40.69
+O301,OUT,FACILITY,20,Committed facility to retail or small business customer,RETAIL_SME,,,,,,,5,Y,13,O-FACILITIES,BASEL,LCR40.64(1)
+O302,OUT,FACILITY,30,"Committed credit facility to non-financial corporate, sovereign, central bank, PSE or MDB",NON_FIN_WHOLESALE,CREDIT,,,,,,10,Y,13,O-FACILITIES,BASEL,LCR40.64(2)
+O303,OUT,FACILITY,40,"Committed liquidity facility to non-financial corporate, sovereign, central bank, PSE or MDB",NON_FIN_WHOLESALE,LIQUIDITY,,,,,,30,Y,13,O-FACILITIES,BASEL,LCR40.64(3)
+O304,OUT,FACILITY,50,Committed credit or liquidity facility to a prudentially supervised bank,BANK,,,,,,,40,Y,13,O-FACILITIES,BASEL,LCR40.64(4)
+O305,OUT,FACILITY,60,Committed credit facility to other financial institution,OTHER_FINANCIAL,CREDIT,,,,,,40,Y,13,O-FACILITIES,BASEL,LCR40.64(5)
+O306,OUT,FACILITY,70,Committed liquidity facility to other financial institution,OTHER_FINANCIAL,LIQUIDITY,,,,,,100,Y,13,O-FACILITIES,BASEL,LCR40.64(6)
+O307,OUT,FACILITY,80,Committed credit or liquidity facility to other legal entity,OTHER_LEGAL_ENTITY,,,,,,,100,Y,13,O-FACILITIES,BASEL,LCR40.64(7)
+O399,OUT,FACILITY,999,Default - facility matched no rule,,,,,,,,100,Y,13,O-FACILITIES,CONSERVATIVE_DEFAULT,Internal control
+O400,OUT,OTHER,10,Contractual outflow due beyond 30 days - outside the horizon,,,,,,OUT,,0,N,14,O-OTHER-CONTRACTUAL,BASEL,LCR40.1
+O401,OUT,OTHER,20,Net derivative cash outflows,,DERIV_NET_OUTFLOW,,,,IN,,100,Y,11,O-DERIV,BASEL,LCR40.49
+O402,OUT,OTHER,30,Additional derivative collateral requirements,,DERIV_COLLATERAL_OUTFLOW,,,,IN,,100,Y,11,O-DERIV,BASEL,LCR40.50 to LCR40.56
+O403,OUT,OTHER,40,Unsecured debt issued by the bank maturing within 30 days,,UNSECURED_DEBT_ISSUED,,,,IN,,100,Y,8,O-DEBT,BASEL,LCR40.43
+O404,OUT,OTHER,50,"Maturing covered bonds, ABS and other structured funding",,STRUCTURED_FUNDING_ISSUED,,,,IN,,100,Y,12,O-DEBT-PRODUCTS,BASEL,LCR40.57 and LCR40.58
+O405,OUT,OTHER,60,Other contractual cash outflows,,OTHER_CONTRACTUAL_OUTFLOW,,,,IN,,100,Y,14,O-OTHER-CONTRACTUAL,BASEL,LCR40.65 and LCR40.74
+O406,OUT,OTHER,70,Contingent trade finance obligations,,TRADE_FINANCE_CONTINGENT,,,,IN,,5,Y,15,O-CONTINGENT,NATIONAL_DISCRETION_ASSUMED,LCR40.71
+O407,OUT,OTHER,80,Guarantees and letters of credit unrelated to trade finance,,GUARANTEE_NON_TRADE,,,,IN,,10,Y,15,O-CONTINGENT,NATIONAL_DISCRETION_ASSUMED,LCR40.67 to LCR40.69
+O499,OUT,OTHER,999,Default - unrecognised outflow type treated as contractual outflow,,,,,,,,100,Y,14,O-OTHER-CONTRACTUAL,CONSERVATIVE_DEFAULT,Internal control
+I100,IN,SFT,10,Secured lending maturing beyond 30 days - outside the horizon,,,,,,OUT,,0,N,17,I-SECURED,BASEL,LCR40.78
+I101,IN,SFT,20,Reverse repo backed by Level 1 assets,,LEVEL_1,,,,IN,,0,Y,17,I-SECURED,BASEL,LCR40.79
+I102,IN,SFT,30,Reverse repo backed by Level 2A assets,,LEVEL_2A,,,,IN,,15,Y,17,I-SECURED,BASEL,LCR40.79
+I103,IN,SFT,40,Reverse repo backed by Level 2B RMBS,,LEVEL_2B_RMBS,,,,IN,,25,Y,17,I-SECURED,BASEL,LCR40.79
+I104,IN,SFT,50,Reverse repo backed by other Level 2B assets,,LEVEL_2B_OTHER,,,,IN,,50,Y,17,I-SECURED,BASEL,LCR40.79
+I105,IN,SFT,60,Margin lending backed by non-HQLA collateral,,MARGIN_NON_HQLA,,,,IN,,50,Y,17,I-SECURED,BASEL,LCR40.79
+I106,IN,SFT,70,Secured lending backed by other collateral,,,,,,IN,,100,Y,17,I-SECURED,BASEL,LCR40.79
+I200,IN,LOAN,10,Non-performing exposure - no inflow recognised,,,,,,,N,0,N,18,I-LOANS-NONFIN,BASEL,LCR40.75
+I201,IN,LOAN,20,Operational balance held at another financial institution,,NOSTRO_OPERATIONAL,,,,,,0,N,18,I-LOANS-FIN,BASEL,LCR40.89
+I202,IN,LOAN,30,No contractual payment due within 30 days (includes loans with no specific maturity),,,,,,OUT,,0,N,18,I-LOANS-NONFIN,BASEL,LCR40.85
+I203,IN,LOAN,40,Contractual inflow from retail or small business customer,RETAIL_SME,,,,,IN,Y,50,Y,18,I-LOANS-RETAIL,BASEL,LCR40.86
+I204,IN,LOAN,50,Contractual inflow from non-financial wholesale counterparty,NON_FIN_WHOLESALE,,,,,IN,Y,50,Y,18,I-LOANS-NONFIN,BASEL,LCR40.87
+I205,IN,LOAN,60,Contractual inflow from financial institution or central bank,FINANCIAL,,,,,IN,Y,100,Y,18,I-LOANS-FIN,BASEL,LCR40.87
+I299,IN,LOAN,999,Default - unrecognised counterparty: no inflow recognised,,,,,,,,0,N,18,I-LOANS-NONFIN,CONSERVATIVE_DEFAULT,Internal control
+I300,IN,SECURITY,10,Encumbered security - redemption proceeds not available,,ENCUMBERED,,,,,,0,N,18,I-SEC-MATURING,INTERNAL_POLICY,Internal policy
+I301,IN,SECURITY,20,Non-HQLA security maturing beyond 30 days - outside the horizon,,,,,,OUT,,0,N,18,I-SEC-MATURING,BASEL,LCR40.88
+I302,IN,SECURITY,30,Non-HQLA security maturing within 30 days,,,,,,IN,,100,Y,18,I-SEC-MATURING,BASEL,LCR40.88
+I400,IN,OTHER,10,Contractual inflow due beyond 30 days - outside the horizon,,,,,,OUT,,0,N,19,I-OTHER,BASEL,LCR40.75
+I401,IN,OTHER,20,Net derivative cash inflows,,DERIV_NET_INFLOW,,,,IN,,100,Y,19,I-OTHER,BASEL,LCR40.91
+I402,IN,OTHER,30,Other contractual cash inflows,,OTHER_CONTRACTUAL_INFLOW,,,,IN,,50,Y,19,I-OTHER,NATIONAL_DISCRETION_ASSUMED,LCR40.93
+I499,IN,OTHER,999,Default - unrecognised inflow type: no inflow recognised,,,,,,,,0,N,19,I-OTHER,CONSERVATIVE_DEFAULT,Internal control

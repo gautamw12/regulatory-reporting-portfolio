@@ -1,0 +1,19 @@
+check_id,check_name,check_type,severity,failed_count,status,detail
+CA01,Level 2 at most 40% and Level 2B at most 15% of HQLA after caps,CALCULATION,HIGH,0,PASS,Max Level 2 share 37.56%; max Level 2B share 15.00%
+CA02,Net outflows = outflows - capped inflows; capped inflows at most 75% of outflows,CALCULATION,HIGH,0,PASS,Max inflows / outflows 30.4%
+CA03,Movement explainer: line impacts sum to the change in the ratio,CALCULATION,HIGH,0,PASS,65 day pairs; largest residual 7.99e-14 pp
+CA04,Driver lines and LIQ1 totals agree with the daily summary,CALCULATION,HIGH,0,PASS,"HQLA, outflows, capped inflows, LIQ1 rows 16 and 20 compared for every date"
+DQ01,Duplicate business key in a position table,DATA_QUALITY,HIGH,0,PASS,No duplicates
+DQ02,Negative balance or amount,DATA_QUALITY,HIGH,0,PASS,No negative amounts
+DQ03,Facility drawn amount exceeds its limit,DATA_QUALITY,MEDIUM,0,PASS,All drawn amounts within limits
+DQ04,Maturity or due date on or before the as-of date,DATA_QUALITY,MEDIUM,0,PASS,No stale contractual dates
+DQ05,Code value not found in reference data,DATA_QUALITY,HIGH,0,PASS,All codes recognised
+DQ06,Credit rating not on the rating scale,DATA_QUALITY,MEDIUM,0,PASS,All ratings recognised
+DQ07,Position treated by a conservative default rule,DATA_QUALITY,HIGH,0,PASS,No default-rule hits
+RC01,Row count: source positions equal engine items,RECONCILIATION,HIGH,0,PASS,CASH+SECURITY 4762/4762; DEPOSIT 17490/17490; LOAN 12474/12474; FACILITY 7062/7062; SFT 1848/1848; OTHER 2037/2037
+RC02,Amount: source balances equal engine unweighted amounts,RECONCILIATION,HIGH,0,PASS,CASH+SECURITY diff 0.00; DEPOSIT diff 0.00; FACILITY diff 0.00; SFT diff 0.00; OTHER diff 0.00
+RC03,Snapshot completeness: all source tables present for every date,RECONCILIATION,HIGH,0,PASS,66 reporting dates checked
+RC04,Row count swing above 10% versus previous day,RECONCILIATION,MEDIUM,0,PASS,No swing above threshold
+RG01,LCR below the regulatory minimum,REGULATORY_ALERT,HIGH,0,PASS,Lowest daily LCR 109.5% on 2026-09-07
+RG02,LCR below the internal early-warning trigger,REGULATORY_ALERT,MEDIUM,1,ALERT,Trigger 110%; below on 2026-09-07 (109.5%)
+RG03,HQLA or inflow cap binding on one or more days,REGULATORY_ALERT,INFO,11,INFO,Binding from 2026-08-24 to 2026-09-07 (11 days)

@@ -1,0 +1,2 @@
+# Only needed to build the Excel packs. The engines use the Python standard library (sqlite3, csv).
+openpyxl>=3.1

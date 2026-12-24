@@ -1,0 +1,17 @@
+rule_id,priority,rule_name,asset_group,issuer_group,encumbered_flag,treasury_control_flag,rw_min_excl,rw_max_incl,rating_rank_min,rating_rank_max,main_index_flag,hqla_level,haircut_pct,driver_line,exclusion_reason,basel_ref
+H010,10,Encumbered asset - excluded from the stock,,,Y,,,,,,,NON_HQLA,100,H-NON,ENCUMBERED,LCR30.16
+H020,20,Not under the control of the liquidity management function - excluded,,,,N,,,,,,NON_HQLA,100,H-NON,NOT_UNDER_TREASURY_CONTROL,LCR30.13 to LCR30.25
+H030,30,Central bank reserves that cannot be drawn down in stress - excluded,CB_REQUIRED_RESERVES,,,,,,,,,NON_HQLA,100,H-NON,NOT_WITHDRAWABLE_IN_STRESS,LCR30.41(2)
+H110,110,Coins and banknotes,CASH,,,,,,,,,LEVEL_1,0,H-L1-CASH,,LCR30.41(1)
+H120,120,Central bank reserves that can be drawn down in stress,CB_RESERVES,,,,,,,,,LEVEL_1,0,H-L1-CB,,LCR30.41(2)
+H130,130,"Marketable securities of sovereigns, central banks, PSEs and MDBs with a 0% risk weight",PUBLIC_SECTOR_DEBT,PUBLIC,,,,0,,,,LEVEL_1,0,H-L1-SEC,,LCR30.41(3)
+H210,210,"Marketable securities of sovereigns, central banks, PSEs and MDBs with a 20% risk weight",PUBLIC_SECTOR_DEBT,PUBLIC,,,0,20,,,,LEVEL_2A,15,H-L2A,,LCR30.43(1)
+H220,220,Corporate debt of a non-financial issuer rated AA- or higher,CORPORATE_DEBT,NON_FINANCIAL,,,,,1,4,,LEVEL_2A,15,H-L2A,,LCR30.43(2)
+H230,230,Covered bond rated AA- or higher (not own-issued),COVERED_BOND,,,,,,1,4,,LEVEL_2A,15,H-L2A,,LCR30.43(2)
+H310,310,Residential mortgage-backed security rated AA or higher,RMBS,,,,,,1,3,,LEVEL_2B,25,H-L2B,,LCR30.45(1)
+H320,320,Corporate debt of a non-financial issuer rated A+ to BBB-,CORPORATE_DEBT,NON_FINANCIAL,,,,,5,10,,LEVEL_2B,50,H-L2B,,LCR30.45(2)
+H330,330,Common equity of a non-financial issuer in a major index,EQUITY,NON_FINANCIAL,,,,,,,Y,LEVEL_2B,50,H-L2B,,LCR30.45(3)
+H340,340,Sovereign or central bank debt rated BBB+ to BBB- not already in Level 1 or 2A,PUBLIC_SECTOR_DEBT,PUBLIC,,,,,8,10,,LEVEL_2B,50,H-L2B,,LCR30.45 FAQ3
+H910,910,Corporate debt issued by a financial institution - not eligible,CORPORATE_DEBT,FINANCIAL,,,,,,,,NON_HQLA,100,H-NON,FINANCIAL_ISSUER,LCR30.43(2) and LCR30.45(2)
+H920,920,Common equity issued by a financial institution - not eligible,EQUITY,FINANCIAL,,,,,,,,NON_HQLA,100,H-NON,FINANCIAL_ISSUER,LCR30.45(3)
+H990,990,Default - meets no HQLA definition,,,,,,,,,,NON_HQLA,100,H-NON,NOT_ELIGIBLE,LCR30

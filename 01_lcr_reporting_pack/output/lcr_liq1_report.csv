@@ -1,0 +1,24 @@
+period_start,period_end,row_no,section,label,unweighted_avg,weighted_avg,n_observations
+2026-07-01,2026-09-30,1,High-quality liquid assets,Total HQLA,,8833199854.67347,66
+2026-07-01,2026-09-30,2,Cash outflows,"Retail deposits and deposits from small business customers, of which:",22764471911.509697,1561889211.4740303,66
+2026-07-01,2026-09-30,3,Cash outflows,Stable deposits,14291159593.538788,714557979.6769394,66
+2026-07-01,2026-09-30,4,Cash outflows,Less stable deposits,8473312317.970908,847331231.7970909,66
+2026-07-01,2026-09-30,5,Cash outflows,"Unsecured wholesale funding, of which:",11022760428.032879,5212490371.640886,66
+2026-07-01,2026-09-30,6,Cash outflows,Operational deposits (all counterparties) and deposits in networks of cooperative banks,3925871346.435303,981467836.6088258,66
+2026-07-01,2026-09-30,7,Cash outflows,Non-operational deposits (all counterparties),6915222414.930909,4049355868.365394,66
+2026-07-01,2026-09-30,8,Cash outflows,Unsecured debt,181666666.66666666,181666666.66666666,66
+2026-07-01,2026-09-30,9,Cash outflows,Secured wholesale funding,,265476450.38602275,66
+2026-07-01,2026-09-30,10,Cash outflows,"Additional requirements, of which:",14072017823.207727,2259506868.1315684,66
+2026-07-01,2026-09-30,11,Cash outflows,Outflows related to derivative exposures and other collateral requirements,397649607.64409095,397649607.64409095,66
+2026-07-01,2026-09-30,12,Cash outflows,Outflows related to loss of funding on debt products,36363636.36363637,36363636.36363637,66
+2026-07-01,2026-09-30,13,Cash outflows,Credit and liquidity facilities,13638004579.199999,1825493624.1238408,66
+2026-07-01,2026-09-30,14,Cash outflows,Other contractual funding obligations,212576396.71272725,212576396.71272725,66
+2026-07-01,2026-09-30,15,Cash outflows,Other contingent funding obligations,8393433496.329545,304202984.63089395,66
+2026-07-01,2026-09-30,16,Cash outflows,TOTAL CASH OUTFLOWS,,9816142282.976128,66
+2026-07-01,2026-09-30,17,Cash inflows,Secured lending (eg reverse repos),1380190319.821515,325463004.7662727,66
+2026-07-01,2026-09-30,18,Cash inflows,Inflows from fully performing exposures,2753870701.5077276,2163184911.0416665,66
+2026-07-01,2026-09-30,19,Cash inflows,Other cash inflows,268594680.90575755,211717208.28840908,66
+2026-07-01,2026-09-30,20,Cash inflows,TOTAL CASH INFLOWS,4402655702.235001,2700365124.096349,66
+2026-07-01,2026-09-30,21,Total adjusted value,Total HQLA,,8785700645.554596,66
+2026-07-01,2026-09-30,22,Total adjusted value,Total net cash outflows,,7115777158.87978,66
+2026-07-01,2026-09-30,23,Total adjusted value,Liquidity Coverage Ratio (%),,123.59448487935107,66

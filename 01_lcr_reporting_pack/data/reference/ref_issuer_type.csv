@@ -1,0 +1,9 @@
+issuer_type,issuer_group,description
+SOVEREIGN,PUBLIC,Sovereign
+CENTRAL_BANK,PUBLIC,Central bank
+PSE,PUBLIC,Public sector entity
+MDB,PUBLIC,Multilateral development bank
+NON_FIN_CORPORATE,NON_FINANCIAL,Non-financial corporate
+BANK,FINANCIAL,Bank
+OTHER_FINANCIAL,FINANCIAL,Other financial institution (insurer / fund / securities firm)
+SPV,SPV,Securitisation special purpose vehicle

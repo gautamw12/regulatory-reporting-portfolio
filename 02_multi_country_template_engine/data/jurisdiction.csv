@@ -1,0 +1,4 @@
+jurisdiction_code,jurisdiction_name,regulator_name,layout_model
+AST,Astoria,Astoria Supervisory Office,Assets first; every line split between residents and non-residents (residency is a reporting dimension in returns such as MAS Notice 610)
+BOR,Borealia,Borealia Banking Commission,Liabilities first; local-currency and foreign-currency columns (as in HKMA return MA(BS)1); year-to-date P&L (as in MA(BS)1C)
+CAS,Cascadia,Cascadia Prudential Board,"Single amount column; loans, securities and deposits broken down by counterparty sector (as in EU FINREP balance sheet templates)"

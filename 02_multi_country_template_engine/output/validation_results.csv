@@ -1,0 +1,26 @@
+period_end,entity_code,rule_id,rule_name,rule_type,severity,lhs,rhs,difference,tolerance,status
+2026-09-30,DB-AST,V-AST-01,Total assets equal total liabilities and equity,INTRA_REPORT,ERROR,23613298.0,23613298.0,0.0,0.5,PASS
+2026-09-30,DB-AST,V-AST-02,Total assets: residents plus non-residents equal total,INTRA_REPORT,ERROR,23613298.0,23613298.0,0.0,0.5,PASS
+2026-09-30,DB-AST,V-AST-03,Total liabilities and equity: residents plus non-residents equal total,INTRA_REPORT,ERROR,23613298.0,23613298.0,0.0,0.5,PASS
+2026-09-30,DB-AST,V-AST-04,Current year profit in the balance sheet equals profit after tax in the P&L,CROSS_REPORT,ERROR,94419.0,94419.0,0.0,0.5,PASS
+2026-09-30,DB-AST,V-AST-05,Movement in total equity equals profit for the period,CROSS_PERIOD,WARNING,,,,0.5,NOT_RUN
+2026-09-30,DB-BOR,V-BOR-01,Total liabilities equal total assets,INTRA_REPORT,ERROR,39697726.0,39697726.0,0.0,0.5,PASS
+2026-09-30,DB-BOR,V-BOR-02,Total assets: local plus foreign currency equal total,INTRA_REPORT,ERROR,39697726.0,39697726.0,0.0,0.5,PASS
+2026-09-30,DB-BOR,V-BOR-03,Current profit in the balance sheet equals profit after tax in the P&L return,CROSS_REPORT,ERROR,154408.0,154408.0,0.0,0.5,PASS
+2026-09-30,DB-BOR,V-BOR-04,Movement in capital and reserves equals profit for the period,CROSS_PERIOD,WARNING,,,,0.5,NOT_RUN
+2026-09-30,DB-CAS,V-CAS-01,Total assets equal total equity and total liabilities,INTRA_REPORT,ERROR,14651361.0,14651361.0,0.0,0.5,PASS
+2026-09-30,DB-CAS,V-CAS-02,Profit for the year in the balance sheet equals the P&L statement,CROSS_REPORT,ERROR,67379.0,67379.0,0.0,0.5,PASS
+2026-09-30,DB-CAS,V-CAS-03,Movement in total equity equals profit for the period,CROSS_PERIOD,WARNING,,,,0.5,NOT_RUN
+2026-12-31,DB-AST,V-AST-01,Total assets equal total liabilities and equity,INTRA_REPORT,ERROR,24174990.0,24174990.0,0.0,0.5,PASS
+2026-12-31,DB-AST,V-AST-02,Total assets: residents plus non-residents equal total,INTRA_REPORT,ERROR,24174990.0,24174990.0,0.0,0.5,PASS
+2026-12-31,DB-AST,V-AST-03,Total liabilities and equity: residents plus non-residents equal total,INTRA_REPORT,ERROR,24174990.0,24174990.0,0.0,0.5,PASS
+2026-12-31,DB-AST,V-AST-04,Current year profit in the balance sheet equals profit after tax in the P&L,CROSS_REPORT,ERROR,124333.0,124333.0,0.0,0.5,PASS
+2026-12-31,DB-AST,V-AST-05,Movement in total equity equals profit for the period,CROSS_PERIOD,WARNING,29914.0,29914.0,0.0,0.5,PASS
+2026-12-31,DB-BOR,V-BOR-01,Total liabilities equal total assets,INTRA_REPORT,ERROR,40149921.0,40149921.0,0.0,0.5,PASS
+2026-12-31,DB-BOR,V-BOR-02,Total assets: local plus foreign currency equal total,INTRA_REPORT,ERROR,40149921.0,40149921.0,0.0,0.5,PASS
+2026-12-31,DB-BOR,V-BOR-03,Current profit in the balance sheet equals profit after tax in the P&L return,CROSS_REPORT,ERROR,203443.0,203443.0,0.0,0.5,PASS
+2026-12-31,DB-BOR,V-BOR-04,Movement in capital and reserves equals profit for the period,CROSS_PERIOD,WARNING,49035.0,49035.0,0.0,0.5,PASS
+2026-12-31,DB-BOR,V-BOR-05,Loans and advances: items A.6.1 to A.6.4 add up to item A.6,INTRA_REPORT,ERROR,22231028.0,22231028.0,0.0,0.5,PASS
+2026-12-31,DB-CAS,V-CAS-01,Total assets equal total equity and total liabilities,INTRA_REPORT,ERROR,14826801.0,14826801.0,0.0,0.5,PASS
+2026-12-31,DB-CAS,V-CAS-02,Profit for the year in the balance sheet equals the P&L statement,CROSS_REPORT,ERROR,89214.0,89214.0,0.0,0.5,PASS
+2026-12-31,DB-CAS,V-CAS-03,Movement in total equity equals profit for the period,CROSS_PERIOD,WARNING,-8165.0,21835.0,-30000.0,0.5,WARN

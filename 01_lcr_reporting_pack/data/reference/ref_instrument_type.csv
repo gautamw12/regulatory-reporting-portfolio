@@ -1,0 +1,12 @@
+instrument_type,asset_group,description
+COINS_BANKNOTES,CASH,Coins and banknotes
+CB_RESERVES,CB_RESERVES,Central bank reserves that can be drawn down in times of stress
+CB_REQUIRED_RESERVES,CB_REQUIRED_RESERVES,Minimum reserve requirement that cannot be drawn down in stress
+GOVT_BOND,PUBLIC_SECTOR_DEBT,Marketable security issued or guaranteed by a sovereign
+CB_BILL,PUBLIC_SECTOR_DEBT,Marketable security issued by a central bank
+PSE_BOND,PUBLIC_SECTOR_DEBT,Marketable security issued or guaranteed by a public sector entity
+MDB_BOND,PUBLIC_SECTOR_DEBT,Marketable security issued by a multilateral development bank
+CORPORATE_BOND,CORPORATE_DEBT,Corporate debt security including commercial paper
+COVERED_BOND,COVERED_BOND,Covered bond
+RMBS,RMBS,Residential mortgage-backed security
+EQUITY,EQUITY,Common equity share

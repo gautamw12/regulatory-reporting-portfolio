@@ -1,0 +1,12 @@
+test_id,planted_error,expected,observed,evidence,result
+CT-00,Nothing (clean run),No structural control fails; no ERROR validation fails,controls not passed 0; validations failed 0,,PASS
+CT-01,Mapping for Astoria line 1.4 (equity investments) deleted,S03 names account 103300 as unmapped; S04 flags the empty line; S05 and V-AST-01 fail because total assets are short,S03 FAIL; S04 FAIL; S05 FAIL; V-AST-01 FAIL,"AST-BS 103300/CORPORATE unmapped,AST-BS 103300/NON_BANK_FI unmapped",PASS
+CT-02,Account 103300 mapped to two Astoria lines (double count),S03 reports 'mapped 2 times'; S05 fails because total assets are overstated,S03 FAIL; S05 FAIL,"AST-BS 103300/CORPORATE mapped 2 times,AST-BS 103300/NON_BANK_FI mapped 2 times",PASS
+CT-03,Cascadia ledger books a corporate term loan to a bank: a sector the sector-based layout has no line for,Ledger still balances (S01 PASS); S03 names CAS-BS 104300/BANK as unmapped; S05 fails,S01 PASS; S03 FAIL; S05 FAIL,CAS-BS 104300/BANK unmapped,PASS
+CT-04,"Borealia trial balance out by 1,000",S01 fails and names the entity; V-BOR-01 fails,S01 FAIL; V-BOR-01 FAIL,DB-AST net 0; DB-BOR net 1000; DB-CAS net 0,PASS
+CT-05,New ledger account 108800 not in the chart of accounts,S02 names the account,S02 FAIL,108800,PASS
+CT-06,"Cascadia total assets formula refers to line 075, which does not exist",S04 reports the broken reference,S04 FAIL,CAS-BS 100 formula references 075,PASS
+CT-07,Impairment charge unmapped in the Borealia P&L return only,S03 names BOR-PL 530100; cross-return rule V-BOR-03 fails (balance-sheet profit no longer equals P&L profit); S07 fails,S03 FAIL; V-BOR-03 FAIL; S07 FAIL,BOR-PL 530100/NA unmapped,PASS
+CT-08,Old definition of Borealia item A.6 not end-dated: two versions in force,S04 reports the line as defined twice,S04 FAIL,BOR-BS A.6 defined twice; BOR-BS A.6 is a data line with no mapping,PASS
+CT-09,Nothing: an earlier period (30 Sep 2026) is rerun with the current release,The form is rendered as it stood then: A.6 is a data line and the new items are absent,A.6 line type DATA; new item cells 0,,PASS
+CT-10,Nothing: a fourth jurisdiction (Deltora) onboarded with 27 inserted metadata rows and no SQL change,New report renders; all structural controls pass; total assets equal the same ledger rendered in the Cascadia layout,controls not passed 0; V-DEL-01 PASS; total assets equal Cascadia rendering True,"DEL-BS total assets 14,826,801",PASS

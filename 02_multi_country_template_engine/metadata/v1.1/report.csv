@@ -1,0 +1,7 @@
+report_code,jurisdiction_code,form_reference,report_name,statement_type,layout_note
+AST-BS,AST,Form AS-B1,Statement of financial position,BS,Assets first. Columns split each line by residency of the counterparty.
+AST-PL,AST,Form AS-P1,Statement of profit or loss (year to date),PL,Net presentation with sub-totals for net interest income and net fee income.
+BOR-BS,BOR,Return BO-AL1,Return of assets and liabilities,BS,Liabilities first; capital and reserves are part of total liabilities. Columns split each line by currency.
+BOR-PL,BOR,Return BO-PL1,Return of current year's profit and loss account,PL,Year to date from the first day of the financial year.
+CAS-BS,CAS,Template CA-F01,Balance sheet statement,BS,"Single carrying-amount column. Securities, loans and deposits are broken down by counterparty sector."
+CAS-PL,CAS,Template CA-F02,Statement of profit or loss,PL,Expense rows are shown in brackets in the label and reported as positive amounts.

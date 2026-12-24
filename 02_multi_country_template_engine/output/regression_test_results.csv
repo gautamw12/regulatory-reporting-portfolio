@@ -1,0 +1,13 @@
+test_id,objective,expected,result,evidence
+RT-01,The release contains data changes only; engine SQL is untouched,Only INSERT / UPDATE on metadata tables; same engine scripts used for both runs,PASS,"7 statements; verbs INSERT, UPDATE; tables line_formula, line_mapping, report_line, validation_rule, validation_term. Engine script hashes: 00_schema.sql 72ce214bc4cfb622, 10_engine.sql f1deaa75b3c04526, 20_controls.sql aa90212e6c42a35f"
+RT-02,Period 2026-09-30 (before the effective date): no report changes in any jurisdiction,"0 cells changed, added or removed",PASS,"254 cells compared across 6 reports; changed 0, added 0, removed 0"
+RT-03,Period 2026-12-31: Astoria and Cascadia reports unchanged,"0 cells changed, added or removed",PASS,"162 cells compared; changed 0, added 0, removed 0"
+RT-04,Period 2026-12-31: Borealia P&L return BO-PL1 unchanged,"0 cells changed, added or removed",PASS,"17 cells compared; changed 0, added 0, removed 0"
+RT-05,"Period 2026-12-31: every existing cell of BO-AL1 keeps its value, including A.6 and total assets",0 existing cells changed; 0 removed,PASS,"75 existing cells compared; changed 0, removed 0"
+RT-06,Only the four new items appear,12 new cells: A.6.1 to A.6.4 in three columns,PASS,"12 new cells on lines A.6.1, A.6.2, A.6.3, A.6.4"
+RT-07,"New items add up to A.6, and A.6 equals the amount reported under the old definition, in every column",Sum of items = A.6 (v1.1) = A.6 (v1.0),PASS,"LCY: items 16,394,420, A.6 new 16,394,420, A.6 old 16,394,420; FCY: items 5,836,608, A.6 new 5,836,608, A.6 old 5,836,608; TOTAL: items 22,231,028, A.6 new 22,231,028, A.6 old 22,231,028"
+RT-08,Each new item equals an independent query on the trial balance,Reported = ledger for all four items,PASS,"A.6.1 7,734,145 = ledger 7,734,145; A.6.2 2,164,986 = ledger 2,164,986; A.6.3 10,295,848 = ledger 10,295,848; A.6.4 2,036,049 = ledger 2,036,049"
+RT-09,Structural controls S01 to S07 pass for both periods after the release,All pass,PASS,14 of 14 control results PASS
+RT-10,Existing validation results are identical; new rule V-BOR-05 runs from the effective date only and passes,"12 existing rules x 2 periods unchanged; V-BOR-05 present for 2026-12-31 only, PASS",PASS,24 existing results identical: True; new results: V-BOR-05 2026-12-31 PASS
+RT-11,Every loan row of the ledger feeds exactly one new item,Ledger loan rows = lineage rows on A.6.1 to A.6.4,PASS,32 ledger rows; 32 lineage rows
+RT-12,Rebuilding from the exported v1.1 files gives identical reports,All cells identical,PASS,520 cells compared

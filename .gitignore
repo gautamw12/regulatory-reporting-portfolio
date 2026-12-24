@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# SQLite databases are rebuilt by the run scripts
+*.db
+.DS_Store
+~$*.xlsx

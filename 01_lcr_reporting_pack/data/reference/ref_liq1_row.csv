@@ -1,0 +1,24 @@
+row_no,section,label,row_type,indent,has_unweighted,has_weighted
+1,High-quality liquid assets,Total HQLA,TOTAL,0,N,Y
+2,Cash outflows,"Retail deposits and deposits from small business customers, of which:",SUBTOTAL,0,Y,Y
+3,Cash outflows,Stable deposits,DATA,1,Y,Y
+4,Cash outflows,Less stable deposits,DATA,1,Y,Y
+5,Cash outflows,"Unsecured wholesale funding, of which:",SUBTOTAL,0,Y,Y
+6,Cash outflows,Operational deposits (all counterparties) and deposits in networks of cooperative banks,DATA,1,Y,Y
+7,Cash outflows,Non-operational deposits (all counterparties),DATA,1,Y,Y
+8,Cash outflows,Unsecured debt,DATA,1,Y,Y
+9,Cash outflows,Secured wholesale funding,DATA,0,N,Y
+10,Cash outflows,"Additional requirements, of which:",SUBTOTAL,0,Y,Y
+11,Cash outflows,Outflows related to derivative exposures and other collateral requirements,DATA,1,Y,Y
+12,Cash outflows,Outflows related to loss of funding on debt products,DATA,1,Y,Y
+13,Cash outflows,Credit and liquidity facilities,DATA,1,Y,Y
+14,Cash outflows,Other contractual funding obligations,DATA,0,Y,Y
+15,Cash outflows,Other contingent funding obligations,DATA,0,Y,Y
+16,Cash outflows,TOTAL CASH OUTFLOWS,TOTAL,0,N,Y
+17,Cash inflows,Secured lending (eg reverse repos),DATA,0,Y,Y
+18,Cash inflows,Inflows from fully performing exposures,DATA,0,Y,Y
+19,Cash inflows,Other cash inflows,DATA,0,Y,Y
+20,Cash inflows,TOTAL CASH INFLOWS,TOTAL,0,Y,Y
+21,Total adjusted value,Total HQLA,ADJUSTED,0,N,Y
+22,Total adjusted value,Total net cash outflows,ADJUSTED,0,N,Y
+23,Total adjusted value,Liquidity Coverage Ratio (%),ADJUSTED,0,N,Y

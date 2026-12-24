@@ -1,0 +1,15 @@
+period_end,control_id,control_name,exceptions,status,detail
+2026-09-30,S01,Trial balance: debits equal credits for every entity,0,PASS,DB-AST net 0; DB-BOR net 0; DB-CAS net 0
+2026-09-30,S02,Trial balance accounts exist in the chart of accounts,0,PASS,All accounts recognised
+2026-09-30,S03,Mapping completeness: every ledger row feeds exactly one line per report,0,PASS,Every row mapped exactly once
+2026-09-30,S04,"Metadata integrity: lines, mappings and formulas are consistent",0,PASS,No issues
+2026-09-30,S05,Reported total assets equal ledger assets,0,PASS,"AST-BS 23,613,298; BOR-BS 39,697,726; CAS-BS 14,651,361"
+2026-09-30,S06,"Reported total liabilities and equity equal ledger liabilities, equity and current-year result",0,PASS,"AST-BS 23,613,298; BOR-BS 39,697,726; CAS-BS 14,651,361"
+2026-09-30,S07,Reported profit after tax equals ledger income less expenses,0,PASS,"AST-PL 94,419; BOR-PL 154,408; CAS-PL 67,379"
+2026-12-31,S01,Trial balance: debits equal credits for every entity,0,PASS,DB-AST net 0; DB-BOR net 0; DB-CAS net 0
+2026-12-31,S02,Trial balance accounts exist in the chart of accounts,0,PASS,All accounts recognised
+2026-12-31,S03,Mapping completeness: every ledger row feeds exactly one line per report,0,PASS,Every row mapped exactly once
+2026-12-31,S04,"Metadata integrity: lines, mappings and formulas are consistent",0,PASS,No issues
+2026-12-31,S05,Reported total assets equal ledger assets,0,PASS,"AST-BS 24,174,990; BOR-BS 40,149,921; CAS-BS 14,826,801"
+2026-12-31,S06,"Reported total liabilities and equity equal ledger liabilities, equity and current-year result",0,PASS,"AST-BS 24,174,990; BOR-BS 40,149,921; CAS-BS 14,826,801"
+2026-12-31,S07,Reported profit after tax equals ledger income less expenses,0,PASS,"AST-PL 124,333; BOR-PL 203,443; CAS-PL 89,214"

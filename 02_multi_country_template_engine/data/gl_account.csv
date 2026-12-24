@@ -1,0 +1,49 @@
+account_code,account_name,account_class,normal_side
+100100,Cash and coins,ASSET,DR
+101100,Balances with central bank,ASSET,DR
+102100,Placements with banks - nostro and call,ASSET,DR
+102200,Placements with banks - term,ASSET,DR
+103100,Government securities,ASSET,DR
+103200,Other debt securities,ASSET,DR
+103300,Equity investments,ASSET,DR
+104100,Residential mortgage loans,ASSET,DR
+104200,Other personal loans,ASSET,DR
+104300,Corporate term loans,ASSET,DR
+104400,Trade finance and bills,ASSET,DR
+104500,Overdrafts,ASSET,DR
+104900,Allowance for loan losses,ASSET,CR
+105100,Derivative financial assets,ASSET,DR
+106100,Property and equipment - cost,ASSET,DR
+106900,Accumulated depreciation,ASSET,CR
+107100,Accrued interest receivable,ASSET,DR
+107200,Other assets,ASSET,DR
+200100,Demand deposits,LIABILITY,CR
+200200,Savings deposits,LIABILITY,CR
+200300,Time deposits,LIABILITY,CR
+201100,Deposits and balances of banks,LIABILITY,CR
+201200,Amounts due to head office and group,LIABILITY,CR
+202100,Debt securities issued,LIABILITY,CR
+203100,Derivative financial liabilities,LIABILITY,CR
+204100,Accrued interest payable,LIABILITY,CR
+204200,Other liabilities,LIABILITY,CR
+204300,Current tax payable,LIABILITY,CR
+300100,Share capital / head office capital,EQUITY,CR
+300200,Statutory and other reserves,EQUITY,CR
+300300,Retained earnings brought forward,EQUITY,CR
+400100,Interest income - loans,INCOME,CR
+400200,Interest income - securities,INCOME,CR
+400300,Interest income - banks,INCOME,CR
+410100,Fee and commission income - lending,INCOME,CR
+410200,Fee and commission income - other services,INCOME,CR
+420100,Net trading income - foreign exchange,INCOME,CR
+420200,Net trading income - securities and derivatives,INCOME,CR
+430100,Other operating income,INCOME,CR
+500100,Interest expense - deposits,EXPENSE,DR
+500200,Interest expense - banks and group,EXPENSE,DR
+500300,Interest expense - debt issued,EXPENSE,DR
+510100,Fee and commission expense,EXPENSE,DR
+520100,Staff costs,EXPENSE,DR
+520200,Premises and equipment,EXPENSE,DR
+520300,Other operating expenses,EXPENSE,DR
+530100,Impairment charge on loans,EXPENSE,DR
+540100,Income tax expense,EXPENSE,DR

@@ -1,0 +1,11 @@
+report_code,column_code,column_order,column_label,residency_filter,currency_filter,is_total
+AST-BS,RES,1,Residents,RES,,N
+AST-BS,NONRES,2,Non-residents,NONRES,,N
+AST-BS,TOTAL,3,Total,,,Y
+AST-PL,TOTAL,1,Year to date,,,Y
+BOR-BS,LCY,1,Local currency,,LCY,N
+BOR-BS,FCY,2,Foreign currencies,,FCY,N
+BOR-BS,TOTAL,3,Total,,,Y
+BOR-PL,TOTAL,1,Year to date,,,Y
+CAS-BS,TOTAL,1,Carrying amount,,,Y
+CAS-PL,TOTAL,1,Current period,,,Y
